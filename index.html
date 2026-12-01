@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Saikat Das — Developer</title>
-    <link rel="stylesheet" href="output.css" />
+    <!-- <link rel="stylesheet" href="output.css" /> -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
@@ -1136,7 +1136,7 @@
               </p>
               <a
                 class="proj-link"
-                href="https://sudosayan.github.io/weather_app/"
+                href="https://sudosayan.github.io/knoweather/"
                 target="_blank"
               >
                 View Live <i class="fa-solid fa-arrow-right"></i>
@@ -1346,7 +1346,11 @@
                 Fully functional calculator built without AI — solves complex
                 math using HTML, CSS, and JavaScript logic.
               </p>
-              <a class="proj-link" href="#" target="_blank">
+              <a
+                class="proj-link"
+                href="https://sudosayan.github.io/calculator/"
+                target="_blank"
+              >
                 View Live <i class="fa-solid fa-arrow-right"></i>
               </a>
             </div>
@@ -2013,11 +2017,11 @@
         .getElementById("resume-btn")
         .addEventListener("click", async () => {
           try {
-            let response = await fetch("sayan_resume.png");
+            let response = await fetch("Saikat_Das_Resume.pdf");
             let blob = await response.blob();
             const link = document.createElement("a");
             link.href = URL.createObjectURL(blob);
-            link.download = "Saikat-Das-Resume.png";
+            link.download = "Saikat-Das-Resume.pdf";
             link.click();
             URL.revokeObjectURL(link.href);
           } catch (e) {
